@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天看高清_天天看高清视频线路_天天看高清在线播放</title>
+<meta name="description" content="天天看高清是专注高清视频观看的品牌，提供天天看高清多条播放线路、清晰度选择与专题片单，帮助用户稳定流畅地在线观看。">
+<meta name="keywords" content="天天看高清,天天看高清视频,天天看高清线路,天天看高清在线播放">
+<meta name="author" content="天天看高清">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="天天看高清_天天看高清视频线路_天天看高清在线播放">
+<meta property="og:description" content="天天看高清聚合高清影视片单与多线路播放，支持清晰度切换、收藏追片与专题推荐。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="天天看高清">
+<link rel="canonical" href="https://www.tiantiankangaobing.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2b5cff;
+    --brand-dark:#1b3fb8;
+    --brand-light:#e8eeff;
+    --accent:#ff7a45;
+    --ink:#14182b;
+    --ink-soft:#495069;
+    --line:#dfe3f0;
+    --bg:#f5f7fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,24,43,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand);}
+  :focus-visible{outline:3px solid rgba(43,92,255,.45);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.5px;}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#6f8cff);
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+    box-shadow:0 6px 16px rgba(43,92,255,.35);
+  }
+  nav.primary{margin-left:auto;}
+  nav.primary ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  nav.primary a{
+    display:block;padding:.5rem .8rem;border-radius:10px;
+    font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+  nav.primary a.active{background:var(--brand);color:#fff;}
+  .toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+  }
+  .search{
+    display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.3rem .3rem .3rem .9rem;
+  }
+  .search input{
+    border:0;background:transparent;font:inherit;font-size:.9rem;width:11rem;padding:.35rem 0;color:var(--ink);
+  }
+  .search input::placeholder{color:#9aa2bd;}
+  .search button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.4rem .9rem;font-size:.85rem;cursor:pointer;
+  }
+  .search button:hover{background:var(--brand-dark);}
+
+  /* hero */
+  .hero{
+    background:radial-gradient(1200px 500px at 80% -10%,#dfe8ff 0%,rgba(223,232,255,0) 60%),
+               linear-gradient(180deg,#ffffff 0%,#f5f7fc 100%);
+    padding:3rem 0 2.5rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:600;
+    color:var(--brand-dark);background:var(--brand-light);border-radius:999px;padding:.3rem .85rem;
+  }
+  h1{font-size:2.15rem;line-height:1.3;margin:1rem 0 .8rem;letter-spacing:.3px;}
+  h1 em{font-style:normal;color:var(--brand);}
+  .lead{color:var(--ink-soft);font-size:1.02rem;max-width:38rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.75rem 1.4rem;border-radius:12px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,92,255,.28);}
+  .btn.primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+  .btn.ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+  .btn.ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+  .stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+  .stats div{min-width:6rem;}
+  .stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+  .stats span{font-size:.82rem;color:var(--ink-soft);}
+  .hero-visual{position:relative;}
+  .hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);}
+  .hero-badge{
+    position:absolute;left:-12px;bottom:20px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:600;
+  }
+  .hero-badge b{color:var(--brand);}
+
+  /* sections */
+  section{padding:3.2rem 0;}
+  section.alt{background:#fff;border-block:1px solid var(--line);}
+  .sec-head{max-width:46rem;margin-bottom:1.8rem;}
+  .sec-head h2{font-size:1.55rem;margin:.2rem 0 .6rem;}
+  .sec-head p{color:var(--ink-soft);margin:0;}
+  .kicker{font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase;}
+
+  .feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;}
+  .feat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .feat:hover,.feat:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d0ff;}
+  .feat .ico{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.8rem;
+  }
+  .feat h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+  .feat p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+  /* filters */
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e6eaf7;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .tagpill{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(20,24,43,.78);color:#fff;
+    font-size:.72rem;padding:.2rem .55rem;border-radius:999px;letter-spacing:.3px;
+  }
+  .card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .card-body h3{margin:0;font-size:1rem;line-height:1.45;}
+  .card-body p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+  .meta-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;}
+  .like{
+    display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.3rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+    transition:all .18s;
+  }
+  .like:hover{border-color:var(--brand);color:var(--brand);}
+  .like.on{background:#fff1ec;border-color:var(--accent);color:#d94a12;font-weight:600;}
+  .fav{
+    margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+  }
+  .fav:hover{border-color:var(--brand);color:var(--brand);}
+  .fav.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+  .empty-hint{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.9rem;}
+  .empty-hint.show{display:block;}
+
+  /* guide */
+  .guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem;}
+  .guide-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+  .guide-item h3{font-size:1.05rem;margin:0 0 .6rem;display:flex;align-items:center;gap:.5rem;}
+  .guide-item .num{
+    width:26px;height:26px;border-radius:8px;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-size:.82rem;flex:0 0 auto;
+  }
+  .guide-item p{margin:0 0 .6rem;font-size:.92rem;color:var(--ink-soft);}
+  .guide-item p:last-child{margin-bottom:0;}
+
+  /* faq */
+  .faq{max-width:52rem;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.75rem;overflow:hidden;
+  }
+  details summary{
+    cursor:pointer;padding:1rem 1.1rem;font-weight:600;font-size:.98rem;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;
+  }
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;}
+  details[open] summary::after{content:"－";}
+  details summary:hover{background:var(--brand-light);}
+  details .ans{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.92rem;}
+
+  /* news */
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.4rem;}
+  article.post{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s,box-shadow .2s;
+  }
+  article.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  article.post time{font-size:.78rem;color:var(--brand-dark);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;}
+  article.post h3{margin:.8rem 0 .5rem;font-size:1.02rem;}
+  article.post p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+  /* subscribe */
+  .subscribe{
+    background:linear-gradient(135deg,#1b3fb8,#2b5cff 55%,#6f8cff);
+    color:#fff;border-radius:22px;padding:2.5rem;display:grid;
+    grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .subscribe h2{margin:0 0 .6rem;font-size:1.5rem;}
+  .subscribe p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem;}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .sub-form input{
+    flex:1 1 12rem;border:0;border-radius:12px;padding:.8rem 1rem;font:inherit;font-size:.92rem;
+  }
+  .sub-form button{
+    border:0;border-radius:12px;padding:.8rem 1.5rem;font:inherit;font-weight:600;
+    background:#fff;color:var(--brand-dark);cursor:pointer;transition:transform .18s;
+  }
+  .sub-form button:hover{transform:translateY(-2px);}
+  .sub-msg{font-size:.85rem;margin-top:.7rem;color:#ffe6d9;min-height:1.2em;}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+    box-shadow:0 10px 30px rgba(20,24,43,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-bg{
+    position:fixed;inset:0;background:rgba(20,24,43,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:95;
+  }
+  .modal-bg.open{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.8rem;
+    box-shadow:0 20px 60px rgba(20,24,43,.35);
+  }
+  .modal h3{margin:0 0 .7rem;font-size:1.15rem;}
+  .modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+  .modal .row{display:flex;gap:.6rem;justify-content:flex-end;}
+
+  /* footer */
+  footer.site{background:#101527;color:#c8cede;padding:3rem 0 1.5rem;margin-top:0;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  footer.site a{font-size:.88rem;color:#c8cede;}
+  footer.site a:hover{color:#fff;}
+  footer.site p{font-size:.88rem;color:#9aa3bd;margin:0 0 .8rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8d95b0;
+  }
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(43,92,255,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    h1{font-size:1.85rem;}
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .subscribe{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .toggle{display:inline-flex;}
+    nav.primary{
+      order:3;flex:0 0 100%;display:none;
+      border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+    }
+    nav.primary.open{display:block;}
+    nav.primary ul{flex-direction:column;gap:.15rem;}
+    .bar{flex-wrap:wrap;}
+    .search{order:2;flex:1 1 100%;margin-top:.6rem;}
+    .search input{width:100%;}
+    h1{font-size:1.6rem;}
+    section{padding:2.4rem 0;}
+    .stats{gap:1rem;}
+    .to-top{right:.7rem;bottom:.9rem;}
+  }
+  @media (max-width:480px){
+    .cards{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="天天看高清 首页">
+      <span class="mark" aria-hidden="true">高清</span>
+      <span>天天看高清</span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航">☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#library">高清片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">最新动态</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索片单或画质关键词" aria-label="搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">◆ 每日更新的高清观看平台</span>
+        <h1>天天看高清，让<em>每一次观看</em>都清晰流畅</h1>
+        <p class="lead">天天看高清围绕“清晰、稳定、好找片”做文章：多条天天看高清视频线路自动切换，1080P 与 4K 画质按需选择，专题片单每日整理，让你打开就能看，看完还想天天看高清。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#library">进入高清片单</a>
+          <a class="btn ghost" href="#guide">查看播放指南</a>
+        </div>
+        <div class="stats">
+          <div><strong>3200+</strong><span>高清片单持续更新</span></div>
+          <div><strong>6 条</strong><span>天天看高清线路</span></div>
+          <div><strong>4K</strong><span>最高画质支持</span></div>
+          <div><strong>99.2%</strong><span>近月播放成功率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="家庭客厅中的大屏电视正在播放天天看高清的清晰画面" width="900" height="620" loading="eager" decoding="async">
+        <div class="hero-badge">今日高清上新 <b>128</b> 部</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform</span>
+        <h2>天天看高清凭什么让人愿意天天打开</h2>
+        <p>我们把播放体验拆成清晰度、线路稳定、检索效率与持续更新四件事，分别用技术手段与人工编排去解决，而不是简单堆一个播放器。</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>智能清晰度匹配</h3>
+          <p>系统根据当前带宽自动推荐 720P、1080P 或 4K 档位，网络波动时平滑降档而不卡顿，网络恢复后自动回到高清晰度，兼顾流量与观感。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>多线路秒级切换</h3>
+          <p>天天看高清线路池实时探测延迟，主线路异常时自动切换到备用源，也可手动选择。切换过程保留播放进度，省去重新找回片段的麻烦。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>专题化片单编排</h3>
+          <p>编辑团队按题材、年份、口碑、画质四个维度整理专题，比如“4K 修复经典”“悬疑短剧合集”，让天天看高清视频的查找路径从三分钟缩短到三十秒。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>大屏与移动端自适应</h3>
+          <p>同一账号在电视、平板与手机上保持记录同步，界面按屏幕宽度自动排布，手机横屏进入沉浸模式，电视端适配遥控器方向键操作。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">★</div>
+          <h3>收藏与追片提醒</h3>
+          <p>收藏感兴趣的片目后，更新当天会出现在首页“我的更新”区域，减少反复搜索。收藏状态在设备间同步，换设备也能接上进度。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">♻</div>
+          <h3>播放环境友好</h3>
+          <p>页面采用轻量结构，首屏资源压缩加载，弱网也能快速呈现片单。播放器默认关闭自动播放与高耗能特效，长时间观看更省电。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2>高清片单：按题材挑选你的今日片目</h2>
+        <p>下面展示的是天天看高清在线播放热度靠前的片目，点击标签可以快速筛选题材，点赞与收藏会立即在页面上给出反馈。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="题材筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-tag="综艺" aria-pressed="false">综艺</button>
+        <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-tag="电影" data-title="雾港来客 4K修复 悬疑电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="天天看高清电影片单中的悬疑电影雾港来客剧照" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">电影 · 4K</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来客</h3>
+            <p>码头旧案与失踪邮包交织，修复版画面层次更清晰，夜色场景的暗部细节保留完整，适合在天天看高清大屏观看。</p>
+            <div class="meta-row">
+              <button class="like" data-n="1286"><span aria-hidden="true">♥</span> <span class="num">1286</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="剧集" data-title="长街灯火 都市剧集 1080P">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="天天看高清剧集长街灯火的都市夜景画面" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">剧集 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>十二集都市群像剧，讲述一条老街上三代人的生计与选择，节奏舒缓，适合下班后连着刷上两集。</p>
+            <div class="meta-row">
+              <button class="like" data-n="934"><span aria-hidden="true">♥</span> <span class="num">934</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录片" data-title="雪线以上 高清纪录片 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=640&q=70" alt="天天看高清纪录片雪线以上的高山雪景实拍" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">纪录片 · 4K</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线以上</h3>
+            <p>六集高原生态纪录片，跟随巡护队记录四季迁徙。航拍镜头色彩饱和，建议选择 4K 档位感受雪面质感。</p>
+            <div class="meta-row">
+              <button class="like" data-n="756"><span aria-hidden="true">♥</span> <span class="num">756</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="综艺" data-title="声场现场 高清综艺 音乐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=640&q=70" alt="天天看高清综艺声场现场的乐队舞台演出画面" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">综艺 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>声场现场</h3>
+            <p>每期邀请三组乐队完成一场小型现场演出，收音与灯位如实呈现。适合搭配耳机，感受现场的空间感。</p>
+            <div class="meta-row">
+              <button class="like" data-n="612"><span aria-hidden="true">♥</span> <span class="num">612</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="动画" data-title="纸飞机旅行 高清动画 家庭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1605106725779-7d84bc3f96b0?auto=format&fit=crop&w=640&q=70" alt="天天看高清动画片纸飞机旅行的明亮手绘风格画面" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">动画 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机旅行</h3>
+            <p>一台旧风扇吹起纸飞机，带观众穿过小镇与河流。全片线条干净、配色柔和，适合亲子共同观看。</p>
+            <div class="meta-row">
+              <button class="like" data-n="845"><span aria-hidden="true">♥</span> <span class="num">845</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="电影" data-title="潮汐钟 科幻电影 高清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="天天看高清科幻电影潮汐钟的电影院放映场景" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">电影 · 4K</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐钟</h3>
+            <p>设定在海潮可逆的架空城市，主角用一座钟楼记录被改写的时间。视觉设计克制，特效集中在几个关键场景。</p>
+            <div class="meta-row">
+              <button class="like" data-n="1102"><span aria-hidden="true">♥</span> <span class="num">1102</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="纪录片" data-title="手作十二时 高清纪录片 工艺">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=640&q=70" alt="天天看高清纪录片手作十二时中的手工木工作坊" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">纪录片 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>手作十二时</h3>
+            <p>跟拍十二位手艺人一天的工作流程，从选料到收工。近景镜头细节清晰，适合想了解传统工艺的观众。</p>
+            <div class="meta-row">
+              <button class="like" data-n="488"><span aria-hidden="true">♥</span> <span class="num">488</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="剧集" data-title="十三楼饭局 高清剧集 轻喜剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=640&q=70" alt="天天看高清轻喜剧十三楼饭局中的餐厅聚餐场景" width="640" height="360" loading="lazy" decoding="async">
+            <span class="tagpill">剧集 · 1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>十三楼饭局</h3>
+            <p>一栋写字楼里的六位租客，靠一张共用餐桌解决纠纷。单集二十五分钟，台词密集，适合碎片时间观看。</p>
+            <div class="meta-row">
+              <button class="like" data-n="721"><span aria-hidden="true">♥</span> <span class="num">721</span></button>
+              <button class="fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配到片目，可以换一个关键词，例如“纪录片”“4K”“悬疑”。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>天天看高清观看指南：三步获得稳定画质</h2>
+        <p>很多观看体验问题并非内容本身，而是设备、网络与档位选择不匹配。按下面三步检查，多数情况可以自行改善。</p>
+      </div>
+      <div class="guide">
+        <div class="guide-item">
+          <h3><span class="num">1</span>先看带宽再定档</h3>
+          <p>1080P 建议实测下行 8Mbps 以上，4K 建议 25Mbps 以上。若共享网络中有下载任务，先暂停再选高清晰度，可避免频繁缓冲。</p>
+          <p>在天天看高清播放器右上角可以看到当前码率与丢帧比例，码率长期低于档位要求时，系统会自动降档提示。</p>
+        </div>
+        <div class="guide-item">
+          <h3><span class="num">2</span>选一条合适的线路</h3>
+          <p>线路列表里显示延迟与在线人数。延迟数值越低，起播越快；高峰期热门线路人数过多时，换一条冷门备用线路往往更流畅。</p>
+          <p>频繁卡顿可尝试关闭播放器的硬件解码再重新加载，或在设置中开启“低缓冲优先”模式，牺牲少量画质换取连续播放。</p>
+        </div>
+        <div class="guide-item">
+          <h3><span class="num">3</span>用收藏代替搜索</h3>
+          <p>看了一半的片目收藏后，下次打开首页即可在“我的更新”找到，不必记住片名。收藏同时会保存上次播放位置，回去接着看即可。</p>
+          <p>需要跨设备继续观看时，确认两端登录同一账号，并在退出前等待进度同步提示出现，避免记录丢失。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于天天看高清视频线路、画质与账号的常见疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>天天看高清的视频线路有什么区别？</summary>
+          <div class="ans">线路是内容的不同分发通道，画面内容一致，差异在于服务器位置与编码方式。主线路起播快，备用线路在高峰时段更稳。页面会自动探测并推荐，你也可以手动切换，切换后播放进度会保留。</div>
+        </details>
+        <details>
+          <summary>为什么同一部片在不同设备上清晰度不同？</summary>
+          <div class="ans">清晰度上限由设备屏幕分辨率和解码能力共同决定。手机通常默认 1080P，老旧电视可能止步 720P。若设备支持 4K 解码但显示 1080P，请检查连接线是否为高速规格并重新选择档位。</div>
+        </details>
+        <details>
+          <summary>收藏的片目更新了会有提醒吗？</summary>
+          <div class="ans">会。收藏后片目进入关注列表，更新当天首页“我的更新”区域会显示红点标记，同时在消息中心生成一条更新记录，点击可直接跳到对应片段。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏的数据会同步到其他设备吗？</summary>
+          <div class="ans">登录同一账号后，点赞数、收藏状态与播放进度都会同步。未登录状态下数据保存在本机浏览器，清理缓存后会丢失，建议登录后使用。</div>
+        </details>
+        <details>
+          <summary>播放时出现声音正常但画面卡住怎么办？</summary>
+          <div class="ans">这是解码器与当前档位不匹配的典型表现。先切换到 720P 观察是否恢复，若恢复说明设备解码压力较大；随后在设置中切换解码模式或更换线路，一般能解决。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2>平台动态与内容更新</h2>
+        <p>天天看高清的线路优化、片单上新与功能调整记录，帮助你了解近期变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="post">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季专题上线：雪景与寒风题材片单</h3>
+          <p>本次专题收录 42 部与雪山、极地、冬季城市相关的高清内容，其中 11 部提供 4K 修复版本，片单按自然、人文、剧情三类分区排列。</p>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>线路池扩容，备用线路延迟下降明显</h3>
+          <p>新增两条边缘节点后，晚间高峰时段备用线路的平均延迟下降约三成，切换线路时的黑屏等待时间从两秒缩短至不到一秒。</p>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>播放器新增码率实时显示</h3>
+          <p>播放界面上方可以查看当前码率、丢帧比例与缓冲时长。观察这些数值有助于判断问题来自网络还是设备，也方便选择合适的清晰度档位。</p>
+        </article>
+        <article class="post">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>纪录片频道专题改版，新增工艺与自然分区</h3>
+          <p>纪录片频道按拍摄对象重新分区，工艺类内容支持按片长筛选，自然类内容补充了拍摄地信息，方便选择感兴趣的片目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅天天看高清每周片单</h2>
+          <p>每周一封邮件，包含本周新增高清片目、专题推荐与画质调优小技巧，不打扰、可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button type="submit">立即订阅</button>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天天看高清</h4>
+        <p>天天看高清是一个围绕高清观看体验组织内容的平台，持续优化天天看高清视频线路与片单编排，让清晰与流畅成为日常。</p>
+      </div>
+      <div>
+        <h4>频道</h4>
+        <ul>
+          <li><a href="#library">高清片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">悬疑电影</a></li>
+          <li><a href="#library">都市剧集</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+          <li><a href="#library">家庭动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>工具</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天天看高清 · 保留所有权利</span>
+      <span>清晰观看 · 稳定线路 · 每日更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="row">
+      <button class="btn ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var toggle = $('#navToggle'), nav = $('#primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  $$('#primaryNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+      $$('#primaryNav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');}, 2200);
+  }
+
+  /* 模态框 */
+  var modalBg = $('#modalBg'), modalTitle = $('#modalTitle'), modalText = $('#modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalBg.classList.add('open');
+    $('#modalClose').focus();
+  }
+  function closeModal(){ modalBg.classList.remove('open'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  modalBg.addEventListener('click', function(e){ if(e.target === modalBg) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 点赞 */
+  $$('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-n'),10);
+    var num = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on){ showToast('已点赞，感谢你的推荐'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  $$('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，下次打开可在“我的更新”找到' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = $$('.chip'), cards = $$('#cards .card'), emptyHint = $('#emptyHint');
+  function applyFilter(tag, keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var okTag = (tag === 'all') || (c.getAttribute('data-tag') === tag);
+      var title = (c.getAttribute('data-title') || '').toLowerCase();
+      var text = (c.textContent || '').toLowerCase();
+      var okKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = okTag && okKw;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+  var currentTag = 'all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentTag = chip.getAttribute('data-tag');
+      chips.forEach(function(x){x.setAttribute('aria-pressed', x === chip ? 'true' : 'false');});
+      applyFilter(currentTag, $('#searchInput').value);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = $('#searchForm'), searchInput = $('#searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      showToast('请输入片名或画质关键词，例如 4K、纪录片');
+      applyFilter(currentTag, '');
+      return;
+    }
+    applyFilter('all', kw);
+    chips.forEach(function(x){x.setAttribute('aria-pressed', x.getAttribute('data-tag') === 'all' ? 'true' : 'false');});
+    currentTag = 'all';
+    var count = cards.filter(function(c){return c.style.display !== 'none';}).length;
+    showToast(count ? '找到 ' + count + ' 个相关片目' : '未找到相关片目，试试其他关键词');
+    if(count){
+      document.getElementById('library').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(currentTag, ''); }
+  });
+
+  /* 订阅表单 */
+  var subForm = $('#subForm'), subMsg = $('#subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = $('#subEmail').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功，每周片单将发送至 ' + email;
+    subForm.reset();
+    showToast('订阅成功，欢迎加入天天看高清片单');
+  });
+
+  /* 复制链接 */
+  $('#copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['features','library','guide','faq','news'].map(function(id){return document.getElementById(id);});
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          $$('#primaryNav a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.tiantiankangaobing.example/#website",
+      "name":"天天看高清",
+      "url":"https://www.tiantiankangaobing.example/",
+      "inLanguage":"zh-CN",
+      "description":"天天看高清是专注高清视频观看的平台，提供多条天天看高清视频线路、清晰度选择与专题片单。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.tiantiankangaobing.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.tiantiankangaobing.example/#brand",
+      "name":"天天看高清",
+      "description":"天天看高清围绕高清观看体验组织内容，持续优化播放线路与片单编排。",
+      "url":"https://www.tiantiankangaobing.example/"
+    }
+  ]
+}
+</script>
+</body>
+</html>
